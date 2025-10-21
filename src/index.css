@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@source "./index.html";
+@source "./src/**/*.{js,ts,jsx,tsx}";
+
+@layer base {
+  html { scroll-behavior: smooth; }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-6xl mx-auto px-4;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-md bg-teal-600 px-5 py-2.5 text-white font-medium shadow hover:bg-teal-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-500/40 transition;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-md border border-teal-600 text-teal-700 px-5 py-2.5 font-medium hover:bg-teal-50 transition;
+  }
+  .section-title {
+    @apply text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900;
+  }
+  .section-subtitle {
+    @apply text-slate-600;
+  }
+}

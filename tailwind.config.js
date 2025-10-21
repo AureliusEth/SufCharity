@@ -1,0 +1,11 @@
+/** @type {import('tailwindcss').Config} */
+import typography from '@tailwindcss/typography'
+
+export default {
+  theme: {
+    extend: {},
+  },
+  plugins: [typography],
+}
+
+
